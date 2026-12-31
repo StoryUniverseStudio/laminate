@@ -1,23 +1,27 @@
 {
-  "$schema": "https://raw.githubusercontent.com/StoryUniverseStudio/asset-format/v1.2.0/asset.schema.json",
+  "$schema": "https://raw.githubusercontent.com/StoryUniverseStudio/asset-format/v1.7.1/asset.schema.json",
   "schema": 1,
   "name": "laminate",
   "title": "Laminate",
   "description": "Wipe-clean laminate tops for Blender and Cycles, in wood prints and plain colours, with matching plastic edging.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "type": "material",
   "license": "CC0-1.0",
   "repository": "https://github.com/StoryUniverseStudio/laminate",
-  "tags": [
-    "desk",
-    "furniture",
-    "laminate",
-    "modern",
-    "office",
-    "school"
-  ],
+  "tags": ["desk", "furniture", "laminate", "modern", "office", "school"],
   "thumbnail": "images/thumbnail.jpg",
-  "blender": {
-    "tested": "5.3"
+  "blender": {"tested": "5.3"},
+  "interface": {
+    "offers": [
+      {"name": "Black edging", "kind": "material", "file": "Laminate.blend", "attributes": ["cavity", "damp", "grime", "wear"]},
+      {"name": "Black laminate", "kind": "material", "file": "Laminate.blend", "attributes": ["cavity", "damp", "grime", "wear"]},
+      {"name": "Brown edging", "kind": "material", "file": "Laminate.blend", "attributes": ["cavity", "damp", "grime", "wear"]},
+      {"name": "Brown oak laminate", "kind": "material", "file": "Laminate.blend", "attributes": ["cavity", "damp", "grime", "wear"]},
+      {"name": "Grey laminate", "kind": "material", "file": "Laminate.blend", "attributes": ["cavity", "damp", "grime", "wear"]},
+      {"name": "Light oak edging", "kind": "material", "file": "Laminate.blend", "attributes": ["cavity", "damp", "grime", "wear"]},
+      {"name": "Light oak laminate", "kind": "material", "file": "Laminate.blend", "attributes": ["cavity", "damp", "grime", "wear"]},
+      {"name": "Maple laminate", "kind": "material", "file": "Laminate.blend", "attributes": ["cavity", "damp", "grime", "wear"]},
+      {"name": "White laminate", "kind": "material", "file": "Laminate.blend", "attributes": ["cavity", "damp", "grime", "wear"]}
+    ]
   }
 }
